@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env/
+
+# Qt / IDE
+.idea/
+.vscode/
+
+# Account data (IMPORTANT)
+Info.json
+
+# Build artifacts
+dist/
+build/
+*.spec

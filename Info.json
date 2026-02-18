@@ -1,0 +1,24 @@
+[
+    {
+        "platform": "Github",
+        "info": {
+            "uid": "",
+            "account": "",
+            "username": "",
+            "password": "",
+            "phone_number": "",
+            "email": ""
+        }
+    },
+    {
+        "platform": "QQ",
+        "info": {
+            "uid": "",
+            "account": "",
+            "username": "",
+            "password": "",
+            "phone_number": "",
+            "email": ""
+        }
+    }
+]
